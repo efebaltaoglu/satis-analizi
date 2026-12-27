@@ -1,0 +1,34 @@
+SATIŞ ANALİZİ - SÖZDE KOD
+
+1.  BAŞLA
+2.  FONKSİYON dosya_oku:
+3.      satislar.txt'yi aç, her satırı virgülden böl ve listeye ekle
+4.      dosya yoksa "Dosya bulunamadı" yaz, boş liste döndür
+5.  FONKSİYON sirala(urunler adetler):
+6.      HER i İÇİN (baştan sona):
+7.          HER j İÇİN (i'den sonrakiler):
+8.              EĞER adetler[j] > adetler[i] İSE
+9.                  adetlerin ve ürünlerin yerini değiştir
+10. FONKSİYON rapor_yaz:
+11.     rapor satırlarını rapor.txt'ye yaz
+12. dosya_oku'yu çağır, satırları al
+13. toplam_ciro ve en_yuksek 0 olsun
+    en_dusuk boş olsun
+    ürün ve adet listeleri boş olsun
+14. HER satır İÇİN:
+15.     toplam_ciro = toplam_ciro + adet * fiyat
+16.     ürün listede varsa adedini artır, yoksa ürünü ve adedini ekle
+17.     en yüksek ve en düşük satışı güncelle
+18. ortalama = toplam_ciro / satır sayısı
+19. sirala'yı çağır (en çok satan en üstte olsun)
+20. rapora toplam, ortalama, en yüksek ve en düşük satışı ekle
+    HER ürün İÇİN ürün adı + adet + (adet / 5 kadar) * ekle
+21. rapor_yaz'ı çağır
+22. secim boş olsun
+23. secim "3" olana kadar TEKRARLA:
+24.     menüyü yaz, secim'i oku
+25.     EĞER secim "1" İSE raporu ekrana yaz
+        DEĞİL EĞER secim "2" İSE en çok satan ürünü yaz
+        DEĞİL EĞER secim "3" İSE "Çıkılıyor" yaz
+        DEĞİLSE "Geçersiz seçim" yaz
+26. BİTİR

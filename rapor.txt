@@ -1,0 +1,11 @@
+Toplam ciro: 76350
+Ortalama satış: 2385.9375
+En yüksek satış: 12600
+En düşük satış: 450
+En çok satan ürünler (her * = 5 adet):
+USB Bellek  50  **********
+Mouse       30  ******
+Kulaklik    20  ****
+Klavye      17  ***
+Webcam       9  *
+Monitor      8  *
